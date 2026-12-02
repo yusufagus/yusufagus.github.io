@@ -298,3 +298,18 @@ body {
 .archive a:focus {
   color: var(--link-hover);
 }
+
+/* Unlisted slide pages */
+.slides-subtitle {
+  font-size: 1.05em;
+  font-weight: 600;
+  margin: -0.4em 0 0.6em;
+}
+
+/* Inline PDF slide viewer */
+.slides-embed {
+  width: 100%;
+  height: 75vh;
+  min-height: 420px;
+  border: 1px solid #e5e5e5;
+}

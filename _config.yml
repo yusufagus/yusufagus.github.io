@@ -54,6 +54,11 @@ defaults:
     values:
       layout: single
       author_profile: true
+  # unlisted slide decks: keep the PDFs out of sitemap.xml
+  - scope:
+      path: "assets/slides"
+    values:
+      sitemap: false
 
 # Reading Files
 include:
